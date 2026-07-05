@@ -1,0 +1,230 @@
+[
+  {
+    "id": "hook",
+    "title": "Hook",
+    "audio": "audio/hook.mp3",
+    "durationSec": 7.08,
+    "captions": [
+      {
+        "text": "你的 Claude Code",
+        "start": 0.1,
+        "end": 1.125
+      },
+      {
+        "text": "是不是想到哪写到哪",
+        "start": 1.375,
+        "end": 2.75
+      },
+      {
+        "text": "没计划",
+        "start": 3.325,
+        "end": 4.088
+      },
+      {
+        "text": "没测试",
+        "start": 4.388,
+        "end": 5.088
+      },
+      {
+        "text": "代码一把梭",
+        "start": 5.325,
+        "end": 6.188
+      }
+    ]
+  },
+  {
+    "id": "what",
+    "title": "是什么",
+    "audio": "audio/what.mp3",
+    "durationSec": 7.608,
+    "captions": [
+      {
+        "text": "Superpowers",
+        "start": 0.1,
+        "end": 1.3
+      },
+      {
+        "text": "就是给它装上工程纪律的技能库",
+        "start": 1.512,
+        "end": 3.65
+      },
+      {
+        "text": "开源项目",
+        "start": 4.225,
+        "end": 5.162
+      },
+      {
+        "text": "一行命令就能装",
+        "start": 5.513,
+        "end": 6.725
+      }
+    ]
+  },
+  {
+    "id": "workflow",
+    "title": "四阶段工作流",
+    "audio": "audio/workflow.mp3",
+    "durationSec": 11.76,
+    "captions": [
+      {
+        "text": "装完之后",
+        "start": 0.1,
+        "end": 0.938
+      },
+      {
+        "text": "它不再上来就写代码",
+        "start": 1.212,
+        "end": 2.638
+      },
+      {
+        "text": "而是强制走四步",
+        "start": 3.0,
+        "end": 4.412
+      },
+      {
+        "text": "先头脑风暴",
+        "start": 4.713,
+        "end": 5.737
+      },
+      {
+        "text": "再写计划",
+        "start": 6.013,
+        "end": 6.812
+      },
+      {
+        "text": "然后实现",
+        "start": 7.138,
+        "end": 7.963
+      },
+      {
+        "text": "最后审查",
+        "start": 8.225,
+        "end": 9.0
+      },
+      {
+        "text": "每一步都有章法",
+        "start": 9.562,
+        "end": 10.875
+      }
+    ]
+  },
+  {
+    "id": "mechanisms",
+    "title": "三大硬核机制",
+    "audio": "audio/mechanisms.mp3",
+    "durationSec": 11.112,
+    "captions": [
+      {
+        "text": "还有三件硬核的事",
+        "start": 0.1,
+        "end": 1.462
+      },
+      {
+        "text": "TDD 红绿循环",
+        "start": 1.762,
+        "end": 3.075
+      },
+      {
+        "text": "先写测试再写代码",
+        "start": 3.263,
+        "end": 4.825
+      },
+      {
+        "text": "子代理并行干活",
+        "start": 5.188,
+        "end": 6.525
+      },
+      {
+        "text": "互不干扰",
+        "start": 6.7,
+        "end": 7.487
+      },
+      {
+        "text": "worktree 隔离",
+        "start": 7.862,
+        "end": 8.825
+      },
+      {
+        "text": "主分支永远干净",
+        "start": 9.012,
+        "end": 10.225
+      }
+    ]
+  },
+  {
+    "id": "compare",
+    "title": "对比",
+    "audio": "audio/compare.mp3",
+    "durationSec": 10.224,
+    "captions": [
+      {
+        "text": "以前你说个需求",
+        "start": 0.1,
+        "end": 1.325
+      },
+      {
+        "text": "它闷头就写",
+        "start": 1.613,
+        "end": 2.55
+      },
+      {
+        "text": "写崩了再改",
+        "start": 2.763,
+        "end": 3.7
+      },
+      {
+        "text": "现在",
+        "start": 4.263,
+        "end": 4.85
+      },
+      {
+        "text": "它先跟你对齐方案",
+        "start": 5.275,
+        "end": 6.388
+      },
+      {
+        "text": "出一份计划文档",
+        "start": 6.588,
+        "end": 7.725
+      },
+      {
+        "text": "你点头它才动手",
+        "start": 8.062,
+        "end": 9.363
+      }
+    ]
+  },
+  {
+    "id": "cta",
+    "title": "CTA",
+    "audio": "audio/cta.mp3",
+    "durationSec": 9.144,
+    "captions": [
+      {
+        "text": "一行命令",
+        "start": 0.1,
+        "end": 0.912
+      },
+      {
+        "text": "给你的 Claude Code 装上超能力",
+        "start": 1.1,
+        "end": 3.525
+      },
+      {
+        "text": "安装命令我放屏幕上了",
+        "start": 4.1,
+        "end": 5.938
+      },
+      {
+        "text": "链接在评论区",
+        "start": 6.188,
+        "end": 7.225
+      },
+      {
+        "text": "快去试试",
+        "start": 7.625,
+        "end": 8.25
+      }
+    ]
+  }
+]
